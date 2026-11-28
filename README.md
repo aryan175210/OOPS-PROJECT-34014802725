@@ -54,10 +54,4 @@ The program creates `incident_log.bin` in the current working directory. Run the
 
 The sample run initializes depot stock, applies a commander override, changes cargo quantities, copies a dynamic manifest, dispatches supplies, evaluates four vehicle types, sorts medical priorities, demonstrates the template queue, prints a formatted fleet table, and reads the saved incident history. A captured run is included as `sample_output.txt`.
 
-## 6. Notes before submission
 
-1. Read the code and be ready to explain the Unit I–IV mapping during viva.
-2. Replace sample depot/incident details with your own if required by your instructor.
-3. Compile and run on the computer you will use for demonstration.
-4. Submit the source and report along with the generated binary log if your instructor requests it.
-5. Add your own name, roll number, section, and submission details to the report cover page before submitting.
