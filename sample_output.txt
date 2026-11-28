@@ -1,0 +1,36 @@
+==============================================
+  ERL-HUB: Emergency Relief Logistics Hub
+==============================================
+Depot: MAIT Relief Depot | Medical kits: 35
+Cargo record: "Water Kits" 22 2
+Cargo identity check (same item): matched
+Estimated depot-to-relief-site distance: 5 km
+Dynamic manifest deep copy created. Entries: 2
+
+Route evaluation (runtime polymorphism):
+AIR-01 aerial route 60 km, ETA 0.333333 hr
+GR-01 ground route 60 km, ETA 1 hr
+AMP-01 amphibious route 60 km, ETA 1.5 hr
+HYB-01 hybrid route 60 km, ETA 0.666667 hr
+Dispatched 2.8 metric tons.
+Safety check: Selected corridor is damaged and unavailable.
+
+Priority medical dispatch (lower number = more urgent):
+  Oxygen         priority 0
+  Trauma kit     priority 1
+  Bandages       priority 2
+
+Generic priority queue order: 1 2 3 
+
+Vehicle fleet summary:
+Vehicle ID      Vehicle Type        Payload (kg)
+AIR-01          Aerial              500
+GR-01           Ground              5000
+AMP-01          Amphibious          1500
+HYB-01          Hybrid Medical      2500
+
+Saved incident to incident_log.bin. Incident history:
+ - Relief convoy dispatched from MAIT Relief Depot; 22 water kits and 10 medical kits allocated.
+
+Active vehicles: 4 | Total dispatched: 2.8 metric tons
+Project demonstration completed.
